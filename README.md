@@ -1,1 +1,2 @@
 # Sentimental-Analysis-Tool
+Sentiment Analysis Tool is an AI-based application that analyzes text to determine the emotion or opinion expressed, such as positive, negative, or neutral. It uses Natural Language Processing (NLP) and machine learning algorithms to understand customer feedback, reviews, social media posts, and survey responses. It helps organizations monitor public opinion, improve customer satisfaction, and make data-driven decisions.
